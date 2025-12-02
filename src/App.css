@@ -1,0 +1,80 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background: url("/assets/spiderman2.jpg") no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.player {
+  width: 340px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: none;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+}
+
+.controls button {
+  margin: 0 10px;
+  font-size: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.controls button:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.1);
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0);
+}
+
+.playlist li {
+  padding: 10px;
+  margin: 5px 0;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.playlist li:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.02);
+}
+
+.playlist li.active {
+  background: rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+}
+
+.seekbar {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  margin: 15px 0;
+  background: rgba(255, 255, 255, 0.25);
+  height: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.seekbar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
